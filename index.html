@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICT Interactive Learning Hub</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0f172a',
+                            accent: '#38bdf8',
+                            secondary: '#818cf8',
+                            surface: '#1e293b'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body
+    class="bg-brand-dark text-slate-200 font-sans leading-relaxed selection:bg-brand-accent selection:text-brand-dark">
+
+    <!-- Navigation -->
+    <nav
+        class="fixed w-full z-50 bg-brand-dark/90 backdrop-blur-md border-b border-slate-700/50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0 cursor-pointer" onclick="showSection('home')">
+                    <span
+                        class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-brand-accent to-brand-secondary">
+                        ICT Hub
+                    </span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <button onclick="showSection('home')"
+                            class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:text-brand-accent transition-colors">Home</button>
+                        <button onclick="showSection('networking')"
+                            class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:text-brand-accent transition-colors">Networking</button>
+                        <button onclick="showSection('ai')"
+                            class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:text-brand-accent transition-colors">Artificial
+                            Intelligence</button>
+                        <button onclick="showSection('frontend')"
+                            class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:text-brand-accent transition-colors">Front-End</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="pt-20 min-h-screen">
+
+        <!-- Hero Section -->
+        <section id="home"
+            class="page-section active-section min-h-[80vh] flex flex-col justify-center items-center text-center px-4">
+            <div class="max-w-4xl mx-auto space-y-8 animate-fade-in-up">
+                <div class="inline-block p-1 rounded-full bg-gradient-to-r from-brand-accent to-brand-secondary mb-4">
+                    <div class="bg-brand-dark rounded-full px-4 py-1 text-sm font-semibold text-brand-accent">
+                        Welcome to the Future of Tech
+                    </div>
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold tracking-tight text-white mb-6">
+                    Master the Core of <br>
+                    <span
+                        class="bg-clip-text text-transparent bg-gradient-to-r from-brand-accent to-brand-secondary">Modern
+                        ICT</span>
+                </h1>
+                <p class="text-xl text-slate-400 max-w-2xl mx-auto mb-10">
+                    Dive deep into the three pillars of the digital world: Networking connectivity, Artificial
+                    Intelligence logic, and Front-End user experiences.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <button onclick="showSection('networking')"
+                        class="px-8 py-3 bg-brand-accent text-brand-dark font-bold rounded-full hover:bg-brand-secondary transition-all transform hover:scale-105 shadow-lg shadow-brand-accent/25">
+                        Start Learning
+                    </button>
+                    <button onclick="showSection('ai')"
+                        class="px-8 py-3 border border-slate-600 rounded-full hover:border-brand-accent hover:text-brand-accent transition-all">
+                        Explore AI
+                    </button>
+                </div>
+            </div>
+
+            <!-- Decorative Elements -->
+            <div
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-brand-accent/10 rounded-full blur-3xl -z-10">
+            </div>
+            <div
+                class="absolute top-1/3 right-10 w-24 h-24 border border-brand-secondary/20 rounded-full animate-float">
+            </div>
+            <div
+                class="absolute bottom-20 left-10 w-32 h-32 border border-brand-accent/20 rounded-full animate-float-delayed">
+            </div>
+        </section>
+
+        <!-- Networking Section -->
+        <section id="networking" class="page-section hidden max-w-7xl mx-auto px-4 py-12">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <div class="space-y-6 animate-slide-in-left">
+                    <h2 class="text-4xl font-bold text-white border-l-4 border-brand-accent pl-4">Networking</h2>
+                    <p class="text-lg text-slate-300">
+                        Computer networking is the practice of connecting computers together to share resources. It is
+                        the backbone of the internet and modern communication.
+                    </p>
+
+                    <div class="bg-brand-surface p-6 rounded-xl border border-slate-700/50">
+                        <h3 class="text-xl font-semibold text-brand-accent mb-4">Key Concepts</h3>
+                        <ul class="space-y-3 text-slate-400">
+                            <li class="flex items-start">
+                                <span class="mr-2 text-brand-secondary">➤</span>
+                                <span><strong>OSI Model:</strong> The 7-layer framework for data communication.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="mr-2 text-brand-secondary">➤</span>
+                                <span><strong>TCP/IP:</strong> The fundamental protocol suite of the internet.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="mr-2 text-brand-secondary">➤</span>
+                                <span><strong>Routing & Switching:</strong> How data finds its way across
+                                    networks.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-brand-surface p-6 rounded-xl border border-slate-700/50">
+                        <h3 class="text-xl font-semibold text-brand-accent mb-4">Real World Use Cases</h3>
+                        <p class="text-slate-400 mb-2">From streaming 4K video to sending an email, networking protocols
+                            ensure data integrity and speed.</p>
+                    </div>
+                </div>
+
+                <!-- Interactive Simulation -->
+                <div class="bg-slate-900 rounded-2xl p-8 border border-slate-700 shadow-2xl animate-slide-in-right">
+                    <h3 class="text-2xl font-bold text-white mb-6 text-center">Data Packet Simulation</h3>
+
+                    <div
+                        class="relative h-40 bg-slate-800 rounded-lg mb-6 overflow-hidden flex items-center justify-between px-8">
+                        <div class="flex flex-col items-center z-10">
+                            <div
+                                class="w-12 h-12 bg-blue-500 rounded-lg flex items-center justify-center shadow-lg shadow-blue-500/50">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01">
+                                    </path>
+                                </svg>
+                            </div>
+                            <span class="text-xs mt-2 text-slate-400">Server</span>
+                        </div>
+
+                        <!-- Connection Line -->
+                        <div class="absolute left-14 right-14 h-1 bg-slate-700 top-1/2 -translate-y-1/2"></div>
+
+                        <!-- Packet -->
+                        <div id="packet"
+                            class="absolute left-14 top-1/2 -translate-y-1/2 w-4 h-4 bg-brand-accent rounded-full shadow-[0_0_10px_#38bdf8] opacity-0 transition-all duration-1000 ease-linear">
+                        </div>
+
+                        <div class="flex flex-col items-center z-10">
+                            <div
+                                class="w-12 h-12 bg-green-500 rounded-lg flex items-center justify-center shadow-lg shadow-green-500/50">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <span class="text-xs mt-2 text-slate-400">Client</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-black/50 p-4 rounded font-mono text-sm text-green-400 h-24 overflow-y-auto mb-4"
+                        id="network-log">
+                        > System ready...<br>
+                    </div>
+
+                    <button onclick="simulateNetwork()"
+                        class="w-full py-3 bg-brand-accent text-brand-dark font-bold rounded-lg hover:bg-brand-secondary transition-colors">
+                        Send Data Packet
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Section -->
+        <section id="ai" class="page-section hidden max-w-7xl mx-auto px-4 py-12">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div
+                    class="order-2 md:order-1 bg-slate-900 rounded-2xl p-8 border border-slate-700 shadow-2xl animate-slide-in-left">
+                    <div class="flex justify-center mb-8">
+                        <div class="relative w-48 h-48">
+                            <div class="absolute inset-0 bg-brand-secondary/20 rounded-full animate-pulse"></div>
+                            <div class="absolute inset-4 bg-brand-secondary/40 rounded-full animate-ping"></div>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <svg class="w-24 h-24 text-brand-secondary" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z">
+                                    </path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="ai-fact-display"
+                        class="bg-brand-surface p-6 rounded-xl border border-brand-secondary/30 min-h-[120px] flex items-center justify-center text-center">
+                        <p class="text-lg text-white font-medium">"AI is the new electricity." - Andrew Ng</p>
+                    </div>
+
+                    <button onclick="generateAIFact()"
+                        class="mt-6 w-full py-3 border-2 border-brand-secondary text-brand-secondary font-bold rounded-lg hover:bg-brand-secondary hover:text-white transition-all">
+                        Generate New AI Fact
+                    </button>
+                </div>
+
+                <div class="order-1 md:order-2 space-y-6 animate-slide-in-right">
+                    <h2 class="text-4xl font-bold text-white border-l-4 border-brand-secondary pl-4">Artificial
+                        Intelligence</h2>
+                    <p class="text-lg text-slate-300">
+                        Artificial Intelligence (AI) refers to the simulation of human intelligence in machines that are
+                        programmed to think like humans and mimic their actions.
+                    </p>
+
+                    <div class="space-y-4">
+                        <div class="p-4 bg-brand-surface rounded-lg border-l-4 border-purple-500">
+                            <h4 class="font-bold text-white">Machine Learning</h4>
+                            <p class="text-sm text-slate-400">Algorithms that improve automatically through experience
+                                and data.</p>
+                        </div>
+                        <div class="p-4 bg-brand-surface rounded-lg border-l-4 border-pink-500">
+                            <h4 class="font-bold text-white">Neural Networks</h4>
+                            <p class="text-sm text-slate-400">Computing systems vaguely inspired by the biological
+                                neural networks that constitute animal brains.</p>
+                        </div>
+                        <div class="p-4 bg-brand-surface rounded-lg border-l-4 border-indigo-500">
+                            <h4 class="font-bold text-white">Natural Language Processing</h4>
+                            <p class="text-sm text-slate-400">The interaction between computers and human language
+                                (e.g., Chatbots, Translation).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Front-End Section -->
+        <section id="frontend" class="page-section hidden max-w-7xl mx-auto px-4 py-12">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <div class="space-y-6 animate-slide-in-left">
+                    <h2 class="text-4xl font-bold text-white border-l-4 border-green-400 pl-4">Front-End Development
+                    </h2>
+                    <p class="text-lg text-slate-300">
+                        Front-end development is the art of creating the visual part of a website that users interact
+                        with. It combines design, logic, and performance.
+                    </p>
+
+                    <div class="bg-brand-surface p-6 rounded-xl border border-slate-700/50">
+                        <h3 class="text-xl font-semibold text-green-400 mb-4">The Trinity</h3>
+                        <div class="grid grid-cols-3 gap-4 text-center">
+                            <div class="p-3 bg-slate-800 rounded-lg">
+                                <div class="text-orange-500 font-bold text-xl mb-1">HTML</div>
+                                <div class="text-xs text-slate-400">Structure</div>
+                            </div>
+                            <div class="p-3 bg-slate-800 rounded-lg">
+                                <div class="text-blue-500 font-bold text-xl mb-1">CSS</div>
+                                <div class="text-xs text-slate-400">Style</div>
+                            </div>
+                            <div class="p-3 bg-slate-800 rounded-lg">
+                                <div class="text-yellow-500 font-bold text-xl mb-1">JS</div>
+                                <div class="text-xs text-slate-400">Logic</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-brand-surface p-6 rounded-xl border border-slate-700/50">
+                        <h3 class="text-xl font-semibold text-green-400 mb-4">Modern Frameworks</h3>
+                        <ul class="list-disc list-inside text-slate-400 space-y-2">
+                            <li>React.js (Component-based)</li>
+                            <li>Vue.js (Progressive framework)</li>
+                            <li>Tailwind CSS (Utility-first styling)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Interactive Demo -->
+                <div class="bg-slate-900 rounded-2xl p-8 border border-slate-700 shadow-2xl animate-slide-in-right">
+                    <h3 class="text-2xl font-bold text-white mb-6">Interactive Style Editor</h3>
+                    <p class="text-slate-400 mb-6">Click the button below to dynamically change the style of the preview
+                        box using JavaScript.</p>
+
+                    <div id="style-preview"
+                        class="h-40 w-full bg-slate-800 rounded-xl flex items-center justify-center transition-all duration-500 mb-8 border-2 border-transparent">
+                        <span class="text-xl font-bold text-slate-500">Preview Box</span>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <button onclick="changeStyle('neon')"
+                            class="p-3 bg-slate-800 hover:bg-slate-700 rounded-lg text-sm font-medium transition-colors text-cyan-400 border border-cyan-400/20">
+                            Apply Neon Glow
+                        </button>
+                        <button onclick="changeStyle('minimal')"
+                            class="p-3 bg-slate-800 hover:bg-slate-700 rounded-lg text-sm font-medium transition-colors text-white border border-white/20">
+                            Apply Minimal
+                        </button>
+                        <button onclick="changeStyle('gradient')"
+                            class="p-3 bg-slate-800 hover:bg-slate-700 rounded-lg text-sm font-medium transition-colors text-purple-400 border border-purple-400/20">
+                            Apply Gradient
+                        </button>
+                        <button onclick="changeStyle('reset')"
+                            class="p-3 bg-slate-800 hover:bg-slate-700 rounded-lg text-sm font-medium transition-colors text-red-400 border border-red-400/20">
+                            Reset Style
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-brand-dark border-t border-slate-800 py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-slate-500">© 2025 ICT Interactive Hub. Built with HTML, Tailwind CSS, and JavaScript.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
